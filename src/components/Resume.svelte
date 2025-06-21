@@ -98,9 +98,30 @@
               <div class="timeline-dot"></div>
               <div class="timeline-content">
                 <div class="timeline-header">
+                  <h4>Senior Executive SAP/BI/Enterprise IT</h4>
+                  <div class="timeline-subtitle">Full Time</div>
+                  <div class="timeline-date">June 2025 - Present</div>
+                </div>
+                <div class="timeline-body">
+                  <p><em>LEAP India Pvt. Ltd.</em></p>
+                  <!-- <ul>
+                    <li>Played a pivotal role in deploying SAC (SAP Analytics Cloud) reports during the migration from Tableau to SAC, managing reporting and KPI accrual across departments such as Warehouse, Repairs, Finance, CRT, and Sales to ensure effective adoption by end users.</li>
+                    <li>Contributed to the SAC deployment by aligning reports with SAP S4 HANA, gaining valuable exposure to the company’s ERP migration from SAP B1 to SAP S4 HANA, driven by the acquisition of its major competitor and the need for a robust IT infrastructure to support the M&A.</li>
+                    <li>Executed the deployment of a sales forecasting model for the Planning department, incorporating ensemble methods like ARIMA, SARIMAX, exponential smoothing, and autoregression to enable accurate warehouse-level sales predictions based on historical data.</li>
+                  </ul> -->
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline">
+            <div class="timeline-item" in:fly={{ y: 20, duration: 500, delay: 700 }}>
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <div class="timeline-header">
                   <h4>Graduate Engineer Trainee</h4>
                   <div class="timeline-subtitle">Full Time</div>
-                  <div class="timeline-date">December 2024 - Present</div>
+                  <div class="timeline-date">December 2024 - June 2025</div>
                 </div>
                 <div class="timeline-body">
                   <p><em>LEAP India Pvt. Ltd.</em></p>
